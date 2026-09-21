@@ -3,19 +3,19 @@ const TESTIMONIALS = [
   {
     quote:
       "Planning ahead gave us so much peace of mind. Dagitari Waruinu guided us with clarity and care at every step — we felt entirely supported.",
-    name: "A Dagitari Waruinu family",
+    name: "Mr and Mrs Adrian Kamwaro",
     initial: "W",
   },
   {
     quote:
       "We finally felt in control of a decision that once felt left to chance. The guidance was personal, clear, and wholly natural.",
-    name: "New parents",
+    name: "Mr and Mrs Dannis Mukhwana",
     initial: "N",
   },
   {
     quote:
       "From the very first call, everything was private, considered, and professional. It truly changed how we approached building our family.",
-    name: "A devoted couple",
+    name: "Mr and Mrs Fabian Omari",
     initial: "D",
   },
 ];

@@ -143,7 +143,7 @@ export default function ContactPage() {
                       KSh 1,499
                     </p>
                     <p className="mt-1 text-xs text-slate-mist">
-                      One-time · includes full membership
+                      Gender Planning membership
                     </p>
                   </div>
                   <Link
